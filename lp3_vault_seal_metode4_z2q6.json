@@ -1,0 +1,13 @@
+{
+  "version": "10.14-Vault-Metode4",
+  "expected_folder": "LP3_UNISM_Hosting_v10_Vault_metode4",
+  "generated_at": "2026-11-30 05:23:55",
+  "files": {
+    "unism_lp3_portal_metode4_m9x4.html": "17e1ebb2dc2c5b864b8b0740b2aa9eab3654035bd7974b0087b08552c1d5ffa7",
+    "lp3_core_gateway_metode4_k7p2.php": "928da1fe2021b703d0e72dec7ff9560964e2bf203edbd74b5d5c96768f1e59b6",
+    "lp3_shield_kern_metode4_v4r8.php": "1647d7916be2ad518e9d37b78f5a9b133263d6152f87e04a98791b553cb19d65",
+    ".htaccess": "ea0d313abb1780ec7cfd152fd3f17c6ebe765748d06f19db57cff7f8fc444bf7",
+    "index.php": "0fa1827a668fbfa00e161c2912fbf2157d5e15fab86dd848389beb10a5190b36"
+  },
+  "seal": "ea2e6d5decbeb8999673691e549036980aec40a8c04c7ecfac33d8cbc075854b"
+}

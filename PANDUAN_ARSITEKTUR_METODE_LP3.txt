@@ -1,0 +1,16 @@
+===========================================================================
+PANDUAN ARSITEKTUR & DEPLOY — LP3 UNISM v10.14 VAULT METODE
+===========================================================================
+Paket ini menggabungkan seluruh fitur LP3 UNISM Vault Sip7 (Rev 2) dengan
+modul tata kelola berbasis 4 kerangka kerja modern:
+1. Porter's Value Chain x TOGAF Standard, 10th Edition (ADM Phases A-H)
+2. Lean & Lean Six Sigma (DMAIC, 8 Wastes, Live DPMO/Sigma) + RACI/RBAC
+3. OCTAVE Allegro (8 Steps) x OCTAVE FORTE, NIST CSF 2.0 & ISO/IEC 27001:2022
+4. Standar Ekspor MS-Word Resmi (Arial 11pt, Judul Rata Tengah, Isi Justify)
+
+CARA DEPLOY:
+- Ekstrak isi folder `LP3_UNISM_Hosting_v10_Vault_metode4` ke direktori web hosting Anda.
+- Tersedia `index.php` + `.htaccess` (bebas HTTP 500 & bebas lockout 423).
+- Klik tombol mengambang "🏛️ Arsitektur & Metode (TOGAF 10 · LSS · OCTAVE)"
+  di kanan bawah portal untuk membuka dashboard interaktif dan mengekspor
+  laporan MS-Word berformat rata kiri-kanan.
